@@ -229,3 +229,128 @@ th {
     grid-template-columns: 1fr;
   }
 }
+
+/* Add Product Modal */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.product-modal {
+  background: #ffffff;
+  width: 100%;
+  max-width: 450px;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.modal-heading h2 {
+  margin: 0;
+  color: #263442;
+}
+
+.close-button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #555;
+}
+
+.product-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.product-modal label {
+  font-weight: 600;
+  color: #263442;
+  margin-top: 8px;
+}
+
+.product-modal input,
+.product-modal select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #d6dce2;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fff;
+  color: #263442;
+}
+
+.product-modal input:focus,
+.product-modal select:focus {
+  outline: 2px solid #c58b46;
+  border-color: #c58b46;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.cancel-button,
+.save-button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.cancel-button {
+  background: #edf0f3;
+  color: #263442;
+}
+
+.save-button {
+  background: #c58b46;
+  color: white;
+}
+
+.save-button:hover,
+.add-button:hover {
+  opacity: 0.9;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 25px;
+  color: #777;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+@media (max-width: 600px) {
+  .product-modal {
+    padding: 20px;
+  }
+
+  .form-buttons button {
+    flex: 1;
+  }
+}
